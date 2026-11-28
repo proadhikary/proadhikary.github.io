@@ -3,13 +3,13 @@
 📍IIT Delhi, Haus Khas, India-110016<br>
 📩 https://proadhikary.github.io<br>
 
-## Lab (tools & games)
+## Pocket (tools & games)
 
 `tools.html` lists browser-only micro-tools and games. Everything runs client-side, so it works on GitHub Pages.
 
 To add one:
 1. Copy an existing folder, e.g. `tools/word-count/` → `tools/my-tool/` (it uses `tools/_shared/tool.css` + `tool.js` for the header, drop zones and downloads).
-2. Add an entry to `tools/registry.js`. The Lab page renders its cards from that list.
+2. Add an entry to `tools/registry.js`. The Pocket page (tools.html) renders its cards from that list.
 
 ## Google Scholar metrics
 

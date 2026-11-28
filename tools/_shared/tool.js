@@ -1,4 +1,4 @@
-/* Shared helpers for Lab tools. Exposes window.Lab. No dependencies. */
+/* Shared helpers for Pocket tools. Exposes window.Lab. No dependencies. */
 (function () {
 	const Lab = {};
 
@@ -11,14 +11,14 @@
 				'<div class="tool-nav-inner">' +
 				'<a class="tool-brand" href="../../index.html">P K A</a>' +
 				'<nav class="tool-crumbs" aria-label="Breadcrumb">' +
-				'<a href="../../tools.html">Lab</a><span aria-hidden="true">/</span><span>' + Lab.escape(title) + "</span>" +
+				'<a href="../../tools.html">Pocket</a><span aria-hidden="true">/</span><span>' + Lab.escape(title) + "</span>" +
 				"</nav></div>";
 		}
 		const foot = document.getElementById("tool-footer");
 		if (foot) {
 			foot.className = "tool-footer";
 			foot.innerHTML =
-				'Part of the <a href="../../tools.html">Lab</a> by ' +
+				'Part of <a href="../../tools.html">Pocket</a> by ' +
 				'<a href="../../index.html">Prottay Kumar Adhikary</a>. Runs entirely in your browser.';
 		}
 	};

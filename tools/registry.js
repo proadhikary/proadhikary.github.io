@@ -1,5 +1,5 @@
-/* LAB REGISTRY
- * Every tool or game in the Lab is one entry here. tools.html renders the
+/* POCKET REGISTRY
+ * Every tool or game in Pocket is one entry here. tools.html renders the
  * grid from this list, so adding a tool = make tools/<id>/index.html + add an entry.
  *
  *   id        folder name under tools/
