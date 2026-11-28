@@ -1,10 +1,10 @@
 {
- "fetched": "2026-11-19T05:28:44+00:00",
+ "fetched": "2026-11-28T07:50:59+00:00",
  "profile": "https://scholar.google.com/citations?user=zjaqexkAAAAJ&hl=en",
  "metrics": {
   "citations": {
-   "all": 203,
-   "recent": 203
+   "all": 204,
+   "recent": 204
   },
   "h_index": {
    "all": 8,
@@ -30,11 +30,11 @@
   },
   {
    "year": 2025,
-   "citations": 72
+   "citations": 71
   },
   {
    "year": 2026,
-   "citations": 77
+   "citations": 79
   }
  ],
  "publications": [
@@ -43,7 +43,7 @@
    "authors": "PK Adhikary, A Srivastava, S Kumar, SM Singh, P Manuja, JK Gopinath, ...",
    "venue": "JMIR Mental Health 11, e57306",
    "year": 2024,
-   "citations": 72,
+   "citations": 71,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zjaqexkAAAAJ&pagesize=100&citation_for_view=zjaqexkAAAAJ:ufrVoPGSRksC",
    "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1878758078594980386"
   },
@@ -66,6 +66,15 @@
    "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7011648706408445723"
   },
   {
+   "title": "Menstrual health education using a specialized large language model in India: development and evaluation study of MenstLLaMA",
+   "authors": "PK Adhikary, I Motiyani, G Oke, M Joshi, K Pathak, SM Singh, ...",
+   "venue": "Journal of Medical Internet Research 27, e71977",
+   "year": 2025,
+   "citations": 15,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zjaqexkAAAAJ&pagesize=100&citation_for_view=zjaqexkAAAAJ:UebtZRa9Y70C",
+   "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4281751877302482490"
+  },
+  {
    "title": "Dzongkha handwritten digit recognition using machine learning techniques",
    "authors": "PK Adhikary, P Dadure, P Saha, P Pakray",
    "venue": "Procedia Computer Science 218, 2350-2358",
@@ -73,15 +82,6 @@
    "citations": 15,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zjaqexkAAAAJ&pagesize=100&citation_for_view=zjaqexkAAAAJ:Tyk-4Ss8FVUC",
    "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12421617783932123600"
-  },
-  {
-   "title": "Menstrual health education using a specialized large language model in India: development and evaluation study of MenstLLaMA",
-   "authors": "PK Adhikary, I Motiyani, G Oke, M Joshi, K Pathak, SM Singh, ...",
-   "venue": "Journal of Medical Internet Research 27, e71977",
-   "year": 2025,
-   "citations": 14,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zjaqexkAAAAJ&pagesize=100&citation_for_view=zjaqexkAAAAJ:UebtZRa9Y70C",
-   "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4281751877302482490"
   },
   {
    "title": "CNLP-NITS at SemEval-2023 Task 10: Online sexism prediction, PREDHATE!",
@@ -97,7 +97,7 @@
    "authors": "SR Laskar, B Paul, PK Adhikary, P Pakray, S Bandyopadhyay",
    "venue": "Proceedings of the sixth conference on machine translation, 284-287",
    "year": 2021,
-   "citations": 10,
+   "citations": 11,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zjaqexkAAAAJ&pagesize=100&citation_for_view=zjaqexkAAAAJ:d1gkVwhDpl0C",
    "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14177680506804110130"
   },
