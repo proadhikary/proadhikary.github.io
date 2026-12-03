@@ -3,6 +3,7 @@ title: "What if your therapist had a second pair of hands?"
 date: 2024-03-03
 summary: "What a coTherapist is, where the idea comes from (co-therapy, junior residents, interns), what my PhD is about, and the questions I keep coming back to."
 tags: [cotherapist, co-therapy, mental healthcare, intelligent systems]
+published: true
 ---
 # What if your therapist had a second pair of hands?
 

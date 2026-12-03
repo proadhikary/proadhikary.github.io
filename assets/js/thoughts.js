@@ -17,6 +17,10 @@
 		return isNaN(t) ? d : t.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 	}
 	function link(t) { return "thoughts.html?p=" + encodeURIComponent(t.slug); }
+	// Every thought is listed; only those with "published: true" can be opened on the live site.
+	// On localhost everything opens, so drafts can be read while writing.
+	var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+	function readable(t) { return local || t.published; }
 
 	function showList(all) {
 		var newest = all.slice().reverse();
@@ -27,10 +31,13 @@
 				if (q && (t.title + " " + t.summary).toLowerCase().indexOf(q) < 0) return;
 				var y = t.date.slice(0, 4);
 				if (y !== year) { year = y; html += '<div class="thought-year">' + esc(y) + "</div>"; }
-				html += '<a class="thought-item" href="' + link(t) + '">' +
-					'<div class="thought-meta">' + esc(niceDate(t.date)) + " · " + t.minutes + " min read</div>" +
+				var meta = '<div class="thought-meta">' + esc(niceDate(t.date)) + " · " + t.minutes + " min read" +
+					(t.published ? "" : local ? " · draft" : " · coming soon") + "</div>" +
 					'<div class="thought-title">' + esc(t.title) + "</div>" +
-					'<div class="thought-summary">' + esc(t.summary) + "</div></a>";
+					'<div class="thought-summary">' + esc(t.summary) + "</div>";
+				html += readable(t)
+					? '<a class="thought-item" href="' + link(t) + '">' + meta + "</a>"
+					: '<div class="thought-item thought-soon">' + meta + "</div>";
 			});
 			items.innerHTML = html || '<p class="t-secondary mt-3">Nothing found.</p>';
 		}
@@ -39,6 +46,7 @@
 	}
 
 	function showEntry(all, slug) {
+		all = all.filter(readable);
 		var i = all.findIndex(function (t) { return t.slug === slug; });
 		if (i < 0) { location.replace("thoughts.html"); return; }
 		var t = all[i];

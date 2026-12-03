@@ -4,6 +4,367 @@
   "title": "What if your therapist had a second pair of hands?",
   "date": "2024-03-03",
   "summary": "What a coTherapist is, where the idea comes from (co-therapy, junior residents, interns), what my PhD is about, and the questions I keep coming back to.",
-  "minutes": 14
+  "minutes": 14,
+  "published": true
+ },
+ {
+  "slug": "the-global-care-gap",
+  "title": "How many people need a listener, and how many listeners does the world have?",
+  "date": "2024-03-10",
+  "summary": "A walk through the WHO Mental Health Atlas 2024 and the treatment gap, turning per-100,000 numbers into towns, queues and waiting rooms.",
+  "minutes": 13,
+  "published": false
+ },
+ {
+  "slug": "india-care-gap",
+  "title": "If 150 million Indians need mental healthcare, who is actually there to give it?",
+  "date": "2024-03-23",
+  "summary": "A walk through India's mental healthcare gap (with a glance at Bangladesh): the National Mental Health Survey numbers, the thin line of psychiatrists, the long road to the clinic, the care pyramid, and the many languages people bring into the room.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "who-cares-for-the-carer",
+  "title": "Who cares for the people who care for our minds?",
+  "date": "2024-04-09",
+  "summary": "Burnout, compassion fatigue and emotional labour among mental healthcare experts, why supervision and personal therapy are built into their training, and what this means for anyone building intelligent systems for them.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "the-helper-tradition",
+  "title": "Has a therapist ever really worked alone?",
+  "date": "2024-05-02",
+  "summary": "From co-therapy rooms in Vienna to grandmothers on benches in Harare, care has always had a helper in the chain, and this post asks where an intelligent coTherapist could sit in that chain, and where it must never sit.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "the-paperwork-monster",
+  "title": "Who writes the notes after the patient leaves?",
+  "date": "2024-05-29",
+  "summary": "Clinicians spend a surprising share of their working lives typing, often late at night, and this repetitive paperwork is the most sensible first job to hand to an intelligent system.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "what-is-computational-psychiatry",
+  "title": "Can a mind be written as an equation?",
+  "date": "2024-07-01",
+  "summary": "A gentle introduction to computational psychiatry: what it is, how scientists use models (prediction errors, reward learning, Bayesian brains) to understand mental disorders, and where language and intelligent systems fit in.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "a-family-history-of-intelligent-systems",
+  "title": "Who are the ancestors of the chatbot on your phone?",
+  "date": "2024-08-07",
+  "summary": "A short, slightly gossipy family history of intelligent systems, from Turing's question and the Dartmouth summer to rule books, expert systems, two cold winters, statistics, deep learning and the transformer, with a note on what each generation means for mental healthcare.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "eliza-and-the-doctor",
+  "title": "Why did people pour their hearts out to a program that understood nothing?",
+  "date": "2024-08-17",
+  "summary": "In 1966 a small MIT program called ELIZA played a therapist so convincingly that people confided in it, and its own creator spent the rest of his life warning us about what that meant.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "what-happens-in-a-therapy-session",
+  "title": "What actually happens inside a therapy room?",
+  "date": "2024-09-01",
+  "summary": "A friendly walk through a therapy session, from the first hello and the intake to the alliance, the techniques, the small skills, the homework, the notes and the goodbye, so we know exactly what any intelligent system would be stepping into.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "therapy-as-conversation",
+  "title": "What is a therapist actually doing with each sentence?",
+  "date": "2024-09-21",
+  "summary": "Therapy is a conversation, and conversations have structure: turns, dialogue acts and utterance types that researchers can label, count and teach to intelligent systems, carefully.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "how-do-language-models-work",
+  "title": "How does a language model actually work, and why does it keep finishing my sentences?",
+  "date": "2024-10-16",
+  "summary": "A simple, kitchen-and-adda explanation of tokens, next-token prediction, training on text, transformers and attention, and the three stages of pretraining, instruction tuning and RLHF.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "is-human-speech-also-prediction",
+  "title": "If a language model only predicts the next word, what am I doing when I talk to you?",
+  "date": "2024-11-15",
+  "summary": "Is human talk also a kind of prediction? A tour of predictive processing in the brain, how we finish each other's sentences, the 200 millisecond miracle of turn-taking, and the places where the comparison with language models falls apart: bodies, goals, memory and care.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "why-a-talking-machine-in-therapy",
+  "title": "If therapy is mostly talk, and a language model only talks, what is it actually good for?",
+  "date": "2024-12-20",
+  "summary": "A walk through the therapy session, job by job, sorting the jobs a talking machine can honestly help with (summaries, notes, psychoeducation, practice clients, reflections) from the ones it cannot carry (presence, responsibility, the relationship itself).",
+  "minutes": 17,
+  "published": false
+ },
+ {
+  "slug": "before-the-cloud-where-did-we-keep-knowledge",
+  "title": "Before the cloud, where did we keep everything we knew?",
+  "date": "2024-12-28",
+  "summary": "A short history of how humans squeezed knowledge into small spaces, from Vedic chanting and palm leaves to Nalanda, the printing press, encyclopaedias and search, and why each era had to answer four questions: how to compress, store, unfold and learn.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "llms-as-compressed-knowledge",
+  "title": "Can a language model fit a library inside a hard disk?",
+  "date": "2025-01-09",
+  "summary": "Why predicting the next word is secretly the same thing as compressing knowledge, what the Hutter Prize and Shannon have to do with ChatGPT, and whether a lossy compressed store of knowledge can be a useful second brain for mental healthcare experts.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "when-compression-is-lossy",
+  "title": "What happens when a compressed library starts making things up?",
+  "date": "2025-01-27",
+  "summary": "If a language model is a compressed library, it is a lossy one. A look at hallucination, confabulation and outdated knowledge, how retrieval-augmented generation helps (and where it does not), and why in mental healthcare a confident wrong answer is the most dangerous answer of all.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "what-can-a-machine-hear",
+  "title": "If a client says \"I am fine\" in a voice that is not fine, which one will the machine believe?",
+  "date": "2025-02-18",
+  "summary": "Therapy is not only words. A walk through voice, prosody, pauses and faces, what emotion recognition research really shows (and the big fight about it), how speech models work, and what today's multimodal intelligent systems can and cannot hear.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "culture-and-bias",
+  "title": "If I tell a machine I have \"tension\", what does it think I mean?",
+  "date": "2025-03-18",
+  "summary": "Intelligent systems learn mostly from WEIRD, English-heavy text, so they often miss how people in India and Bangladesh actually talk about suffering. A tour of WEIRD data, cultural bias in language models, idioms of distress like \"tension\" and \"dil ghabrana\", and why translation is not the same as cultural understanding.",
+  "minutes": 17,
+  "published": false
+ },
+ {
+  "slug": "why-my-work",
+  "title": "Why would a computer science person spend his PhD on therapy notes?",
+  "date": "2025-04-19",
+  "summary": "The four reasons behind my thesis: too few mental healthcare experts and long queues, too little time and too much paperwork, patients who speak in mixed Bengali, Hindi and English with quiet cultural cues, and the need for fair, on-device intelligent systems that help with early detection and triage.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "imagined-impact",
+  "title": "What would a good working day look like if a coTherapist actually did its job?",
+  "date": "2025-05-27",
+  "summary": "Four imagined, clearly labelled days in Indian mental healthcare show what a coTherapist could change (notes, risk flags, access in Indian languages, fair and audited systems), with the evidence for each and the limits that come with it.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "the-map-of-the-thesis",
+  "title": "What does a PhD in mental healthcare intelligence actually look like from above?",
+  "date": "2025-06-06",
+  "summary": "A map of my thesis as four connected problems: multilingual data and summarisation, detecting symptoms and behaviours, predicting treatment response and automating intervention, and phenotypes with critical evaluation and ethics, and why most of it is about findings rather than fixes.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "what-data-does-mental-healthcare-need",
+  "title": "What does an intelligent system need to eat before it can help a therapist?",
+  "date": "2025-06-21",
+  "summary": "A tour of the data that mental healthcare intelligence depends on (session transcripts and audio, clinical notes, EHRs, questionnaires like PHQ-9 and GAD-7, social media), why each one is so hard to get, and why consent and trust sit underneath all of it.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "the-hidden-labour-of-annotation",
+  "title": "Who reads the pain before the machine does?",
+  "date": "2025-07-11",
+  "summary": "Behind every mental health dataset sits a crowd of people who read distress line by line and labelled it: who they are, how we measure their agreement, what the work costs them, and what fair pay looks like.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "who-else-is-in-the-room",
+  "title": "When you tell your therapist a secret, who else is in the room?",
+  "date": "2025-08-05",
+  "summary": "Mental health data may be the most sensitive data a person ever creates. A tour of why it is so sensitive, why de-identification is weaker than it sounds, what India's Mental Healthcare Act 2017 and Digital Personal Data Protection Act 2023 say, how HIPAA and GDPR compare, and why on-device and federated approaches matter for a coTherapist.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "why-data-shapes-the-model",
+  "title": "Why does a general model talk like a general model?",
+  "date": "2025-09-04",
+  "summary": "What pretraining and fine-tuning really do, why domain adaptation matters for mental healthcare, what MenstLLaMA and coTherapist taught me about specialised models, and why a thousand good examples can beat a mountain of noisy ones.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "summarising-therapy-sessions",
+  "title": "Can an intelligent system tell you what really happened in a fifty-minute therapy session?",
+  "date": "2025-10-09",
+  "summary": "Why session summaries matter to mental healthcare experts, the difference between extractive, abstractive and aspect-based summaries, why judging a summary is so hard, and what my own benchmarks on counselling summaries and therapy notes found.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "is-more-data-always-better",
+  "title": "If a model gets better with more data, why can't we just make more patients?",
+  "date": "2025-10-16",
+  "summary": "Scaling laws, synthetic data and simulated patients, what our review of clinical mental health datasets actually found, and why a mountain of data is not the same as a handful of data that a clinician would trust.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "who-is-missing-from-the-data",
+  "title": "If the data is crooked, can the machine stand straight?",
+  "date": "2025-10-29",
+  "summary": "Bias enters mental health data long before any model is trained, through who gets sampled, labelled and measured, and through the human shortcuts of annotators and clinicians, which is why my work reports bias instead of claiming to remove it.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "can-a-machine-hear-sadness-in-your-pronouns",
+  "title": "Can a machine hear sadness in your pronouns?",
+  "date": "2025-11-15",
+  "summary": "What research really says about language markers of depression and anxiety (first-person pronouns, absolutist words, social media studies), how classifiers are built on them, why a correlation is not a diagnosis, and why a careless label can hurt more than it helps.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "can-a-machine-hear-change-talk",
+  "title": "Can a machine hear the moment someone starts to change?",
+  "date": "2025-12-08",
+  "summary": "How motivational interviewing sessions are coded line by line (MISC and MITI), what change talk and sustain talk are, what automated behaviour coding research has managed so far, and how all of this could help supervision and training of mental healthcare experts.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "what-does-the-body-say",
+  "title": "What does the body say that the words do not, and can a machine read it?",
+  "date": "2026-01-04",
+  "summary": "A friendly tour of nonverbal communication theory (paralanguage, kinesics, proxemics, Ekman's basic emotions and their critics), why the famous 93% nonverbal claim is a myth, what silence means in therapy, and what intelligent systems can honestly sense from bodies and pauses.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "which-language-do-you-cry-in",
+  "title": "Which language do you cry in?",
+  "date": "2026-02-06",
+  "summary": "In Indian therapy rooms people rarely speak one clean language. They mix languages, often in Roman script, and switch exactly when feelings get heavy. Why that trips up intelligent systems, and why translating everything into English is not enough.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "what-happens-after-the-flag",
+  "title": "What should a machine do when it hears someone wants to die?",
+  "date": "2026-03-15",
+  "summary": "What suicide risk detection research can and cannot do, why detecting risk without escalating it is dangerous, how to design alerts that keep a human in the loop without drowning MHx in false alarms, and where safety plans and helplines in India and Bangladesh fit.",
+  "minutes": 17,
+  "published": false
+ },
+ {
+  "slug": "will-this-treatment-work-for-me",
+  "title": "Can an intelligent system tell which treatment will work for you?",
+  "date": "2026-03-25",
+  "summary": "Precision psychiatry promises to match each person to the treatment that will help them, but predicting treatment response is hard, and models that shine in one trial often fall flat in the next.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "what-can-a-machine-do-on-its-own",
+  "title": "Which parts of therapy can a machine do on its own?",
+  "date": "2026-04-09",
+  "summary": "What can be automated in mental healthcare (psychoeducation, between-session check-ins, homework reminders, practice) and what cannot, how levels of automation help us think about it, what the Woebot, Wysa and Therabot studies really show, and why task-shifting works best for the simple things.",
+  "minutes": 17,
+  "published": false
+ },
+ {
+  "slug": "is-depression-one-thing",
+  "title": "Is \"depression\" one thing, or a thousand different people sharing one word?",
+  "date": "2026-04-29",
+  "summary": "Why broad labels like depression hide many different people, what RDoC and HiTOP propose instead, what clustering and subtyping research has found (and failed to replicate), and whether data-driven phenotypes can match treatment response better than DSM and ICD labels.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "how-do-you-grade-a-machine-therapist",
+  "title": "How do you grade a therapist, and can you grade a machine the same way?",
+  "date": "2026-05-24",
+  "summary": "How mental healthcare experts are rated (Cognitive Therapy Rating Scale, MITI, Working Alliance Inventory), what goes wrong when we judge language models only by how nice they sound, how the coTherapist paper tried to measure therapist-like behaviour in a small model, and why clinicians must sit at the centre of evaluation.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "how-does-a-therapist-learn",
+  "title": "Can a machine learn to be a therapist the way a junior resident does?",
+  "date": "2026-06-23",
+  "summary": "How interns and junior residents actually become therapists (apprenticeship, role play, supervision, feedback, reflective practice and deliberate practice), and what it would mean for a coTherapist to learn the same way, with the same humility.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "can-a-machine-grade-its-own-homework",
+  "title": "Can an intelligent system grade its own homework?",
+  "date": "2026-07-28",
+  "summary": "Self-refining agents, Reflexion, memory and autoresearch loops show that intelligent systems can improve from feedback, but only when the feedback comes from outside their own head, which matters a lot in mental healthcare.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "in-praise-of-small-language-models",
+  "title": "Does a coTherapist really need a giant brain, or will a small one do?",
+  "date": "2026-08-05",
+  "summary": "In praise of small language models: why SLMs (on-device, private, cheap, fast, fine-tunable on Indian languages) suit mental healthcare, how distillation and quantisation squeeze big models into small ones, what my few months on quantisation at IIIT Hyderabad taught me, and when a big model is still the right tool.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "can-a-machine-have-character",
+  "title": "Can a machine have character, or only a very good mask?",
+  "date": "2026-08-17",
+  "summary": "Personas, consistency, values and written constitutions for language models, the difference between a personality and a mask, and why a coTherapist needs a stable, humble character that owns its mistakes and gets a little better every day.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "who-is-leaning-on-whom",
+  "title": "Who is leaning on whom, the human on the machine or the machine on the human?",
+  "date": "2026-09-04",
+  "summary": "People already lean on chatbots for emotional support without supervision, MHx may lose skills they stop using, and language models in turn lean completely on human feedback, data and correction, so a coTherapist has to be designed for dependence in both directions.",
+  "minutes": 17,
+  "published": false
+ },
+ {
+  "slug": "who-is-speaking-in-the-middle",
+  "title": "Who is speaking when an intelligent system sits in the middle?",
+  "date": "2026-09-26",
+  "summary": "A person talking to an intelligent system, intelligent systems talking to each other, and an intelligent system sitting between two people are three different rooms, and in each one meaning, trust and responsibility move around in ways a coTherapist has to respect.",
+  "minutes": 16,
+  "published": false
+ },
+ {
+  "slug": "why-do-i-want-to-be-an-ethnographer",
+  "title": "Why does a computer science PhD student secretly want to be an ethnographer?",
+  "date": "2026-10-24",
+  "summary": "A personal note about my urge to one day sit in the field and study people (or machines, if they take over), what ethnography really is, and how it could help us understand care between humans and intelligent systems.",
+  "minutes": 15,
+  "published": false
+ },
+ {
+  "slug": "what-would-a-good-cotherapist-look-like",
+  "title": "So, what would a good coTherapist actually look like?",
+  "date": "2026-11-25",
+  "summary": "Pulling many threads of this journal together into one proposal: a coTherapist that writes notes, summarises, flags risk and escalates, speaks Indian languages on small private models, is judged by MHx, has a humble character, learns from its mistakes and keeps the human at the centre",
+  "minutes": 16,
+  "published": false
  }
 ]
