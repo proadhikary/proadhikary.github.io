@@ -15,13 +15,8 @@ $(document).ready(function(){
 	// Force light mode only
 	localStorage.theme = "light";
 	
-	// First time, check the locale
-	let userLang = navigator.language || navigator.userLanguage;
-	if(localStorage.getItem("lan") === null){
-		localStorage.lan = "en";
-		if (userLang.split('-')[0] == "bn" || userLang.split('-')[0] == "es")
-			localStorage.lan = "es";
-	}
+	// The language toggle is hidden for now, so always show English.
+	localStorage.lan = "en";
 
 	if(localStorage.lan == "es") {
 		$('#language-toggle').addClass("bn");
