@@ -256,7 +256,8 @@ function initializeDefaultSection() {
 		experience: "#experienceContent",
 		conferences: "#conferencesContent",
 		projects: "#projectsContent",
-		lab: "#labContent"
+		lab: "#labContent",
+		thoughts: "#thoughtsContent"
 	};
 
 	if (!sectionMap[defaultSection]) {

@@ -814,3 +814,37 @@ input.check-toggle-round-flat:checked+label:after {
 	.proj-title { font-size: 1.1rem; }
 	.proj-desc { text-align: left; }
 }
+
+/* THOUGHTS - research journal */
+.thoughts-search { max-width: 320px; }
+.thought-year { font-size: 2.2em; font-weight: 100; margin-top: 18px; padding-bottom: 6px; border-bottom: 1px #D9DDDC solid; }
+.thought-item { display: block; padding: 14px 0; border-bottom: 1px #D9DDDC solid; color: #212529; text-decoration: none; }
+.thought-item:hover .thought-title { text-decoration: underline; }
+.thought-meta { color: #6c757d; font-size: 0.9em; }
+.thought-title { font-size: 1.2rem; font-weight: 500; line-height: 1.35; margin-top: 2px; }
+.thought-summary { color: #6c757d; font-size: 0.95em; margin-top: 2px; }
+.thought-back { color: #6c757d; text-decoration: none; font-size: 0.95em; }
+.thought-back:hover { color: #212529; text-decoration: underline; }
+.thought-h1 { font-size: 2rem; font-weight: 500; line-height: 1.3; margin: 4px 0 18px; }
+.thought-meta-under { margin: -10px 0 22px; }
+.thought-body { line-height: 1.75; }
+.thought-body h2 { font-size: 1.4rem; font-weight: 500; margin-top: 2rem; }
+.thought-body h3 { font-size: 1.15rem; font-weight: 500; margin-top: 1.5rem; }
+.thought-body p, .thought-body li { text-align: justify; text-justify: inter-word; }
+.thought-body a { color: #212529; text-decoration: underline; text-decoration-color: #c4c8c7; text-underline-offset: 3px; }
+.thought-body a:hover { text-decoration-color: #212529; }
+.thought-body blockquote { border-left: 3px solid #D9DDDC; padding: 2px 0 2px 14px; color: #495057; margin: 1.2rem 0; }
+.thought-body blockquote p { margin-bottom: 0.4rem; }
+.thought-body table { width: 100%; margin: 1rem 0; font-size: 0.95em; display: block; overflow-x: auto; }
+.thought-body th, .thought-body td { border-bottom: 1px solid #D9DDDC; padding: 6px 8px; vertical-align: top; }
+.thought-body pre { background: #f8f9fa; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 0.9em; }
+.thought-body img { max-width: 100%; }
+.thought-story { display: block; background: #f8f9fa; border: 1px dashed #c4c8c7; padding: 8px 12px; border-radius: 6px; font-size: 0.95em; margin: 0.6rem 0; }
+.thought-pager { display: flex; justify-content: space-between; gap: 16px; margin-top: 40px; padding-top: 16px; border-top: 1px #D9DDDC solid; }
+.thought-pager > span { flex: 1; }
+.thought-pager a { display: block; color: #212529; }
+@media (max-width: 576px) {
+	.thought-body p, .thought-body li { text-align: left; }
+	.thought-h1 { font-size: 1.6rem; }
+	.thoughts-search { max-width: none; }
+}
