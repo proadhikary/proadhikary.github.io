@@ -7,7 +7,7 @@ published: true
 ---
 # What if your therapist had a second pair of hands?
 
-> *Before you read: I wrote this on 3 March 2024, and it sat in a drawer for 1005 days. I am putting it up today, 3 December 2026, mostly as I wrote it. The thinking is from that day, but I have linked a few things that only exist now: papers of mine that grew out of these ideas (published between 2024 and 2026), and a few updated numbers. So if a 2024 entry seems to know the future, that is why. (No time machine, sadly.)*
+> *Before you read: I wrote this on 3 March 2024, and it sat in a drawer for 1005 days. I am putting it up on 3 December 2026, mostly as I wrote it. The thinking is from that day, but I have linked a few things that only exist now: papers of mine that grew out of these ideas (published between 2024 and 2026), and a few updated numbers. So if a 2024 entry seems to know the future, that is why. (No time machine, sadly.)*
 
 Have you ever watched a busy doctor and thought, "this person needs one more of themselves"?
 
@@ -32,7 +32,7 @@ What I find interesting is *why* people did co-therapy. The literature collected
 
 And the downsides are listed too: it costs more (two salaries for one session), the pair can compete or clash, and if the two therapists get too close, their attention can drift away from the client.
 
-Keep both lists in your head. A good coTherapist (the machine kind, which plan to create) should give the first list and avoid the second. Especially that last point. A helper that pulls attention *away* from the client is not a helper, it is a distraction.
+Keep both lists in your head. A good coTherapist (the machine kind, which I plan to create) should give the first list and avoid the second. Especially that last point. A helper that pulls attention *away* from the client is not a helper, it is a distraction.
 
 ## There is always a helper in the room
 

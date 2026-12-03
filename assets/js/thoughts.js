@@ -50,7 +50,7 @@
 			fetch(FORM + "/formResponse", { method: "POST", mode: "no-cors", body: data })
 				.then(function () {
 					form.reset();
-					st.textContent = "Thank you, it reached me.";
+					st.textContent = "Thank you, it reached him.";
 				})
 				.catch(function () {
 					st.innerHTML = 'Could not send. <a href="' + FORM + "/viewform?usp=pp_url&" + FIELD + "=" +
