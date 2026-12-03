@@ -41,7 +41,7 @@
 			});
 			items.innerHTML = html || '<p class="t-secondary mt-3">Nothing found.</p>';
 		}
-		search.addEventListener("input", function () { render(search.value); });
+		if (search) search.addEventListener("input", function () { render(search.value); });
 		render("");
 	}
 
