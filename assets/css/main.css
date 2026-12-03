@@ -907,3 +907,7 @@ input.check-toggle-round-flat:checked+label:after {
 		text-align: right;
 	}
 }
+/* THOUGHTS - comment box under each entry */
+.thought-comment { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px #D9DDDC solid; }
+.thought-comment-h { font-size: 1.25rem; font-weight: 500; margin-bottom: 2px; }
+.thought-comment textarea { resize: vertical; }
