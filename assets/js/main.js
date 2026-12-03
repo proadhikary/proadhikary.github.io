@@ -42,6 +42,14 @@ $(document).ready(function(){
 
 	});
 
+	// Close the mobile menu when tapping anywhere outside it.
+	$(document).on('click', function(e) {
+		const navbar = document.getElementById('collapsingNavbar3');
+		if (navbar && navbar.classList.contains('show') && !$(e.target).closest('#collapsingNavbar3, .navbar-toggler').length) {
+			bootstrap.Collapse.getOrCreateInstance(navbar).hide();
+		}
+	});
+
 	$('#navbarList .nav-link').click(function() {
 		if ($(window).width() < 768) {
 			const navbar = document.getElementById('collapsingNavbar3');
