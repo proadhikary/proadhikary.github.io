@@ -123,7 +123,7 @@ The Mental Health Atlas 2024 found that the median government spending on mental
 
 Four cents. At recent exchange rates that is roughly three or four rupees, per person, per year, for mental health. A cup of cutting chai costs more than that. (Try comparing that with your own monthly chai budget. It is a humbling moment for both you and the chai.)
 
-The [*Lancet* Commission on global mental health and sustainable development](https://doi.org/10.1016/S0140-6736(18)31612-X), led by Vikram Patel and colleagues in 2018, put the other side of the bill: an estimated loss of **US$ 16 trillion to the global economy due to mental disorders between 2010 and 2030**, driven partly by the early age of onset and loss of productivity across life. So we are saving pennies on care and losing trillions on not caring. If this were a household budget, any Bengali [thakruma](https://en.wikipedia.org/wiki/Thakurmar_Jhuli) would have taken away the chequebook long ago.
+The [*Lancet* Commission on global mental health and sustainable development](https://doi.org/10.1016/S0140-6736(18)31612-X), led by Vikram Patel and colleagues in 2018, put the other side of the bill: an estimated loss of **US$ 16 trillion to the global economy due to mental disorders between 2010 and 2030**, driven partly by the early age of onset and loss of productivity across life. So we are saving pennies on care and losing trillions on not caring. If this were a household budget, any Bengali [thakurma](https://en.wikipedia.org/wiki/Thakurmar_Jhuli) would have taken away the chequebook long ago.
 
 ## What did the Lancet Commission say we should do?
 
