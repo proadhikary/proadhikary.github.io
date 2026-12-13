@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-05T20:30:51+00:00",
+ "fetched": "2026-12-13T04:28:22+00:00",
  "profile": "https://scholar.google.com/citations?user=zjaqexkAAAAJ&hl=en",
  "metrics": {
   "citations": {
-   "all": 206,
-   "recent": 206
+   "all": 208,
+   "recent": 208
   },
   "h_index": {
    "all": 8,
@@ -34,7 +34,7 @@
   },
   {
    "year": 2026,
-   "citations": 80
+   "citations": 81
   }
  ],
  "publications": [
@@ -106,7 +106,7 @@
    "authors": "A Mandal, PK Adhikary, H Arnaout, I Gurevych, T Chakraborty",
    "venue": "arXiv preprint arXiv:2508.09809",
    "year": 2025,
-   "citations": 8,
+   "citations": 9,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zjaqexkAAAAJ&pagesize=100&citation_for_view=zjaqexkAAAAJ:hqOjcs7Dif8C",
    "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3627662611785304640"
   },
@@ -129,6 +129,15 @@
    "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10916434061700704926"
   },
   {
+   "title": "Towards richer AI-assisted psychotherapy note-making and performance benchmarking",
+   "authors": "PK Adhikary, S Singh, S Singh, P Sharma, P Soni, R Choudhary, ...",
+   "venue": "medRxiv, 2025.06. 25.25330252",
+   "year": 2025,
+   "citations": 5,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zjaqexkAAAAJ&pagesize=100&citation_for_view=zjaqexkAAAAJ:Se3iqnhoufwC",
+   "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4054825829926991395"
+  },
+  {
    "title": "Exploring the efficacy of large language models in summarizing mental health counseling sessions: benchmark study. JMIR Mental Health, 11: e57306. context learning",
    "authors": "PK Adhikary, A Srivastava, S Kumar, SM Singh, P Manuja, JK Gopinath, ...",
    "venue": "Proceedings of the Tenth Workshop on Computational Linguistics and Clinical …",
@@ -136,15 +145,6 @@
    "citations": 5,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zjaqexkAAAAJ&pagesize=100&citation_for_view=zjaqexkAAAAJ:4TOpqqG69KYC",
    "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13297843943700747487"
-  },
-  {
-   "title": "Towards richer AI-assisted psychotherapy note-making and performance benchmarking",
-   "authors": "PK Adhikary, S Singh, S Singh, P Sharma, P Soni, R Choudhary, ...",
-   "venue": "medRxiv, 2025.06. 25.25330252",
-   "year": 2025,
-   "citations": 4,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zjaqexkAAAAJ&pagesize=100&citation_for_view=zjaqexkAAAAJ:Se3iqnhoufwC",
-   "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4054825829926991395"
   },
   {
    "title": "TextSumEval-2022: overview of the textual summary evaluation task",
