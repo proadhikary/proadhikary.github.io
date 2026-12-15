@@ -41,7 +41,7 @@
 			var st = document.getElementById("cStatus");
 			if (document.getElementById("cWebsite").value) return; // bots fill hidden fields
 			if (!text) { st.textContent = "Please write something first."; return; }
-			var page = location.origin + location.pathname + "?p=" + t.slug;
+			var page = window.thoughtPage ? location.origin + location.pathname : location.origin + location.pathname + "?p=" + t.slug;
 			var body = "Page: " + t.title + "\n" + page + "\n" + (name ? "From: " + name + "\n" : "") + "\n" + text;
 			var data = new URLSearchParams();
 			data.append(FIELD, body);
@@ -78,7 +78,11 @@
 			})
 			.catch(function () { });
 	}
-	function link(t) { return "thoughts.html?p=" + encodeURIComponent(t.slug); }
+	// Published thoughts have their own page (thoughts/<slug>/, made by scripts/build_seo.py). Localhost
+	// keeps using thoughts.html?p=<slug>, which always shows the latest text.
+	function link(t) {
+		return !local && t.published ? "thoughts/" + t.slug + "/" : "thoughts.html?p=" + encodeURIComponent(t.slug);
+	}
 	// Every thought is listed; only those with "published: true" can be opened on the live site.
 	// On localhost everything opens, so drafts can be read while writing.
 	var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
@@ -146,8 +150,19 @@
 				a.rel = "noopener";
 			});
 			document.title = t.title + " | Thoughts";
+			var canon = document.querySelector('link[rel="canonical"]');
+			if (canon && t.published) canon.href = "https://proadhikary.github.io/thoughts/" + t.slug + "/";
 			window.scrollTo(0, 0);
 		});
+	}
+
+	// A thought's own page already holds its text; only the comment box and read count are added here.
+	if (window.thoughtPage) {
+		var pager = view.querySelector(".thought-pager");
+		if (pager) pager.insertAdjacentHTML("beforebegin", commentBox());
+		wireComment(window.thoughtPage);
+		showReads(window.thoughtPage);
+		return;
 	}
 
 	fetch("thoughts/index.json").then(function (r) { return r.json(); }).then(function (all) {

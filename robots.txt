@@ -1,0 +1,5 @@
+# Search engines and chatbots are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://proadhikary.github.io/sitemap.xml
