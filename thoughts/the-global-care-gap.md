@@ -162,7 +162,7 @@ I wanted to see that flattening with my own eyes, so (much later, in December 20
 - India has about **9,556** active registrations across those four groups. For roughly 143 crore people, that is about **7 per 10 lakh**, or **one for every one and a half lakh people**. Clinical psychologists alone are about 5,000, which is **3 or 4 per 10 lakh**.
 - **Delhi** has 1,092 of them, about **48 per 10 lakh** (one for every 20,000 people or so). **Bihar** has 69 for more than 13 crore people, which is **not even one per 10 lakh** (one for every 19 lakh). Same country, a gap of nearly **100 times**, which is bigger than the gap between low-income and high-income countries in the Atlas table above.
 - Five states and union territories (Delhi, Maharashtra, Uttar Pradesh, Kerala and Haryana) hold **half** of everyone on this list.
-- About **265 of India's 763 districts** have nobody from these four groups on the register at all.
+- Only 5,980 of these registrations come with a district. Going by them, **327 of India's 763 districts** have nobody listed. (The real number should be somewhat lower, since the rest could be sitting anywhere.)
 
 So go back to the town of one lakh. If it sits in Bihar, by this slice it does not even get one whole person. It shares one with eighteen other towns. My national medians were hiding a second, inner gap, and that one is closer to home.
 
