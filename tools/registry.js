@@ -13,7 +13,7 @@ window.LAB_CATEGORIES = {
 	image: { en: "Image", es: "ছবি" },
 	research: { en: "Research", es: "গবেষণা" },
 	text: { en: "Text", es: "লেখা" },
-	games: { en: "Games", es: "গেম" }
+	therapists: { en: "For Therapists", es: "থেরাপিস্টদের জন্য" }
 };
 
 window.LAB_TOOLS = [
@@ -86,13 +86,14 @@ window.LAB_TOOLS = [
 	{ id: "clean-text", category: "text", icon: "fa-solid fa-broom", color: "#3d4148", isNew: true, title: { en: "Clean Pasted Text", es: "পেস্ট করা লেখা পরিষ্কার করুন" }, desc: { en: "Fix text copied from a PDF: join broken lines, repair split words and tidy spaces and quotes.", es: "পিডিএফ থেকে কপি করা লেখা ঠিক করুন: ভাঙা লাইন জোড়া দিন, ভাঙা শব্দ মেলান, ফাঁকা জায়গা ও উদ্ধৃতিচিহ্ন গুছিয়ে নিন।" } },
 	{ id: "text-diff", category: "text", icon: "fa-solid fa-code-compare", color: "#3d4148", isNew: true, title: { en: "Compare Texts", es: "লেখা তুলনা করুন" }, desc: { en: "See what changed between two versions of a text, word by word or line by line.", es: "একটি লেখার দুটি সংস্করণের মধ্যে কী বদলেছে তা শব্দ বা লাইন ধরে দেখুন।" } },
 	{ id: "team-picker", category: "text", icon: "fa-solid fa-shuffle", color: "#3d4148", isNew: true, title: { en: "Random Picker & Groups", es: "এলোমেলো বাছাই ও দল গঠন" }, desc: { en: "Pick a random name, draw several, split a list into groups or shuffle the order.", es: "এলোমেলোভাবে একটি নাম বাছুন, কয়েকটি তুলুন, তালিকা দলে ভাগ করুন বা ক্রম এলোমেলো করুন।" } },
-	{
-		id: "reviewer-2",
-		category: "games",
-		icon: "fa-solid fa-gamepad",
-		color: "#b8901f",
-		title: { en: "Reviewer #2", es: "রিভিউয়ার #২" },
-		desc: { en: "Steer your manuscript past rejection stamps and collect citations.", es: "রিজেকশন এড়িয়ে সাইটেশন সংগ্রহ করুন। একটি ছোট গেম।" },
-		isNew: true
-	}
+	// Games for therapists: built by scripts/build_games.mjs
+	{ id: "myth-busters", category: "therapists", icon: "fa-solid fa-circle-check", color: "#3d4148", isNew: true, title: { en: "AI Myth Busters", es: "এআই মিথ বাস্টার্স" }, desc: { en: "Fact or fiction? Swipe through claims about what AI can and can't do.", es: "সত্যি না মিথ্যা? এআই কী পারে আর কী পারে না, তা যাচাই করুন।" } },
+	{ id: "memory-matrix", category: "therapists", icon: "fa-solid fa-clone", color: "#3d4148", isNew: true, title: { en: "Memory Matrix", es: "মেমরি ম্যাট্রিক্স" }, desc: { en: "Match tech words with what they mean, in plain language.", es: "প্রযুক্তির শব্দের সঙ্গে সহজ ভাষায় তার অর্থ মেলান।" } },
+	{ id: "prompt-architect", category: "therapists", icon: "fa-solid fa-cubes", color: "#3d4148", isNew: true, title: { en: "Prompt Architect", es: "প্রম্পট আর্কিটেক্ট" }, desc: { en: "Build a good AI prompt for a clinical task, piece by piece.", es: "ক্লিনিক্যাল কাজের জন্য ধাপে ধাপে ভালো প্রম্পট তৈরি করুন।" } },
+	{ id: "secure-the-space", category: "therapists", icon: "fa-solid fa-magnifying-glass", color: "#3d4148", isNew: true, title: { en: "Secure the Space", es: "সিকিউর দ্য স্পেস" }, desc: { en: "Spot the privacy risks hiding in three rooms, before time runs out.", es: "সময় শেষ হওয়ার আগে তিনটি ঘরে লুকানো গোপনীয়তার ঝুঁকি খুঁজুন।" } },
+	{ id: "data-redactor", category: "therapists", icon: "fa-solid fa-marker", color: "#3d4148", isNew: true, title: { en: "Data Redactor", es: "ডেটা রিড্যাক্টর" }, desc: { en: "Black out the identifying details in a session note before it's shared.", es: "শেয়ার করার আগে সেশন নোট থেকে পরিচয় প্রকাশ করে এমন তথ্য ঢেকে দিন।" } },
+	{ id: "privacy-patrol", category: "therapists", icon: "fa-solid fa-shield-halved", color: "#3d4148", isNew: true, title: { en: "Privacy Patrol", es: "প্রাইভেসি প্যাট্রোল" }, desc: { en: "Pick the right defence for each threat and keep client records safe.", es: "প্রতিটি হুমকির জন্য সঠিক প্রতিরক্ষা বেছে ক্লায়েন্টের রেকর্ড নিরাপদ রাখুন।" } },
+	{ id: "bias-blaster", category: "therapists", icon: "fa-solid fa-crosshairs", color: "#3d4148", isNew: true, title: { en: "Bias Blaster", es: "বায়াস ব্লাস্টার" }, desc: { en: "Hit the flawed data, let the good data through, keep the model fair.", es: "ত্রুটিপূর্ণ ডেটা আটকান, ভালো ডেটা যেতে দিন।" } },
+	{ id: "firewall-hopper", category: "therapists", icon: "fa-solid fa-stairs", color: "#3d4148", isNew: true, title: { en: "Firewall Hopper", es: "ফায়ারওয়াল হপার" }, desc: { en: "Jump up through the security layers and dodge the malware.", es: "নিরাপত্তার স্তর পেরিয়ে লাফিয়ে উঠুন আর ম্যালওয়্যার এড়ান।" } },
+	{ id: "algorithm-rhythm", category: "therapists", icon: "fa-solid fa-music", color: "#3d4148", isNew: true, title: { en: "Algorithm Rhythm", es: "অ্যালগরিদম রিদম" }, desc: { en: "Catch the real data to the beat and let the hallucinations go.", es: "তালে তালে আসল ডেটা ধরুন, বানানো তথ্য ছেড়ে দিন।" } }
 ];

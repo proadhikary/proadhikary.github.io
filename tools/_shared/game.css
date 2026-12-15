@@ -1,0 +1,64 @@
+/* Frame around the therapist games. The games themselves are styled in ../_games/. */
+.game-frame {
+	display: flex;
+	flex-direction: column;
+	height: min(760px, calc(100vh - 110px));
+	min-height: 520px;
+	border: 2px solid var(--rule);
+	border-radius: 20px;
+	overflow: hidden;
+	background: #fff;
+}
+
+.game-frame.big,
+.game-frame:fullscreen {
+	position: fixed;
+	inset: 0;
+	z-index: 1000;
+	width: 100vw;
+	height: 100vh;
+	height: 100dvh;
+	min-height: 0;
+	border: 0;
+	border-radius: 0;
+}
+
+.game-bar {
+	flex: none;
+	display: flex;
+	justify-content: flex-end;
+	gap: 0.5rem;
+	padding: 0.5rem 0.75rem;
+	background: var(--paper-2);
+	border-bottom: 1px solid var(--rule);
+}
+
+.game-bar .btn {
+	padding: 0.35rem 0.8rem;
+	font-size: 0.82rem;
+}
+
+.game-stage {
+	position: relative;
+	flex: 1;
+	min-height: 0;
+}
+
+.game-fail {
+	padding: 2rem;
+	text-align: center;
+}
+
+.game-next {
+	text-align: center;
+	font-size: 0.9rem;
+	color: var(--muted);
+}
+
+@media (max-width: 600px) {
+	.game-frame {
+		height: calc(100vh - 90px);
+		height: calc(100svh - 90px);
+		min-height: 460px;
+	}
+}

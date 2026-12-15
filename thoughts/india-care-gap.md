@@ -93,22 +93,31 @@ What pyramid? This one comes from WHO's guidance on the "optimal mix of services
 Here is a simple version I made:
 
 ```
-                    /\
-                   /  \        Long-stay and specialist services
-                  /    \       (few people, most cost)
-                 /------\
-                /        \     Psychiatric services in general hospitals
-               /----------\
-              /            \   Community mental health services
-             /--------------\
-            /                \ Mental health in PRIMARY CARE
-           /------------------\
-          /                    \  INFORMAL COMMUNITY CARE
-         /   (family, friends,  \ (self-help groups, neighbours,
-        /  teachers, faith, para \ community workers)
-       /--------------------------\
-      /          SELF-CARE         \  (many people, least cost)
-     /______________________________\
+                         /\
+                        /  \
+                       /    \
+                      / Long \
+                     / -stay  \
+                    / services \
+                   /------------\
+                  / Psychiatric  \
+                 / services in    \
+                / general hospitals\
+               /--------------------\
+              /    Community mental  \
+             /    health services     \
+            /--------------------------\
+           /      Mental health in      \
+          /        PRIMARY CARE          \
+         /--------------------------------\
+        /     INFORMAL COMMUNITY CARE      \
+       /   (family, friends, self-help      \
+      /    groups, neighbors, teachers,      \
+     /     faith, community workers)          \
+    /------------------------------------------\
+   /                 SELF-CARE                  \
+  /          (many people, least cost)           \
+ /________________________________________________\
 ```
 
 The idea is simple: the wide base is where most people are and where most of the need can be met. The narrow top is the specialist, the hospital, the psychiatrist I counted above.
