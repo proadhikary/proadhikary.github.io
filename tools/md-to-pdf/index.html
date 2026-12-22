@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!-- seo:start (scripts/build_seo.py) -->
+	<title>Markdown to PDF: free, in your browser | Pocket</title>
+	<meta name="description" content="Convert Markdown to a clean PDF in your browser, with tables, code, LaTeX maths and page breaks. Free and private. Nothing is uploaded.">
+	<meta name="author" content="Prottay Kumar Adhikary">
+	<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+	<link rel="canonical" href="https://proadhikary.github.io/tools/md-to-pdf/">
+	<link rel="alternate" type="application/rss+xml" title="Thoughts by Prottay Kumar Adhikary" href="https://proadhikary.github.io/feed.xml">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Markdown to PDF: free, in your browser | Pocket">
+	<meta property="og:description" content="Convert Markdown to a clean PDF in your browser, with tables, code, LaTeX maths and page breaks. Free and private. Nothing is uploaded.">
+	<meta property="og:url" content="https://proadhikary.github.io/tools/md-to-pdf/">
+	<meta property="og:image" content="https://proadhikary.github.io/assets/img/og/site.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:site_name" content="Prottay Kumar Adhikary">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Markdown to PDF: free, in your browser | Pocket">
+	<meta name="twitter:description" content="Convert Markdown to a clean PDF in your browser, with tables, code, LaTeX maths and page breaks. Free and private. Nothing is uploaded.">
+	<meta name="twitter:image" content="https://proadhikary.github.io/assets/img/og/site.png">
+	<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Markdown to PDF",
+   "description": "Convert Markdown to a clean PDF in your browser, with tables, code, LaTeX maths and page breaks. Free and private. Nothing is uploaded.",
+   "url": "https://proadhikary.github.io/tools/md-to-pdf/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+   },
+   "author": {
+    "@id": "https://proadhikary.github.io/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://proadhikary.github.io/#person",
+   "name": "Prottay Kumar Adhikary",
+   "alternateName": [
+    "Prottay Adhikary",
+    "P. K. Adhikary",
+    "প্রত্যয় কুমার অধিকারী",
+    "proadhikary"
+   ],
+   "givenName": "Prottay",
+   "familyName": "Adhikary",
+   "url": "https://proadhikary.github.io/",
+   "image": "https://proadhikary.github.io/assets/img/pro.ico",
+   "jobTitle": "Doctoral Researcher",
+   "description": "Prottay Kumar Adhikary is a PhD researcher at IIT Delhi working on NLP and intelligent systems for mental healthcare: therapy conversations, clinical notes and small language models that support therapists.",
+   "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Indian Institute of Technology Delhi",
+    "alternateName": "IIT Delhi",
+    "url": "https://home.iitd.ac.in/"
+   },
+   "alumniOf": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "National Institute of Technology Silchar"
+    },
+    {
+     "@type": "EducationalOrganization",
+     "name": "Notre Dame College, Dhaka"
+    }
+   ],
+   "knowsAbout": [
+    "Natural language processing",
+    "Large language models",
+    "Small language models",
+    "AI for mental health",
+    "Psychotherapy conversation summarisation",
+    "Clinical note generation",
+    "Human-computer interaction",
+    "Mental health workforce in India and Bangladesh"
+   ],
+   "knowsLanguage": [
+    "Bengali",
+    "English",
+    "Hindi"
+   ],
+   "sameAs": [
+    "https://scholar.google.com/citations?user=zjaqexkAAAAJ&hl=en",
+    "https://orcid.org/0000-0002-3025-9721",
+    "https://github.com/proadhikary",
+    "https://www.linkedin.com/in/proadhikary/",
+    "https://www.researchgate.net/profile/Prottay-Adhikary"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://proadhikary.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Pocket",
+     "item": "https://proadhikary.github.io/tools.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Markdown to PDF",
+     "item": "https://proadhikary.github.io/tools/md-to-pdf/"
+    }
+   ]
+  }
+ ]
+}
+	</script>
+	<!-- seo:end -->
+	<meta name="theme-color" content="#faf8f3">
+	<link rel="icon" type="image/x-icon" href="../../assets/img/pro.ico">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+	<link rel="stylesheet" href="../_shared/tool.css?v=20261203">
+	<style>
+		.tool-main { max-width: 1200px; }
+		.md-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; }
+		@media (max-width: 900px) { .md-grid { grid-template-columns: 1fr; } }
+		#md { font-family: var(--mono); font-size: 0.86rem; line-height: 1.5; min-height: 560px; resize: vertical; }
+		.opts { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: end; margin-bottom: 1rem; }
+		.opts label.field { margin: 0; }
+		.opts select { min-width: 120px; }
+		.check { display: flex; gap: 0.45rem; align-items: center; font-size: 0.86rem; }
+		.dropzone.slim { padding: 0.7rem 1rem; margin-bottom: 0.75rem; }
+		.dropzone.slim strong { font-size: 0.9rem; }
+
+		/* The page preview. The same rules are used when printing. */
+		.paper-wrap { background: var(--paper-2); border: 2px solid var(--rule); border-radius: 20px; padding: 1.25rem; max-height: 760px; overflow: auto; }
+		#doc { background: #fff; margin: 0 auto; box-shadow: 0 1px 4px rgba(0, 0, 0, .15); color: #111; overflow-wrap: break-word; }
+		#doc.sans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Bengali", sans-serif; }
+		#doc.serif { font-family: Charter, "Iowan Old Style", Georgia, Cambria, "Times New Roman", "Noto Serif Bengali", serif; }
+		#doc h1, #doc h2, #doc h3, #doc h4 { line-height: 1.25; margin: 1.3em 0 0.5em; break-after: avoid; }
+		#doc h1 { font-size: 1.85em; padding-bottom: 0.25em; border-bottom: 1px solid #ddd; }
+		#doc h2 { font-size: 1.4em; }
+		#doc h3 { font-size: 1.15em; }
+		#doc > :first-child { margin-top: 0; }
+		#doc p, #doc ul, #doc ol, #doc blockquote, #doc pre, #doc table { margin: 0 0 0.9em; }
+		#doc li + li { margin-top: 0.2em; }
+		#doc a { color: #0b4f9c; }
+		#doc blockquote { padding: 0.1em 1em; border-left: 3px solid #ccc; color: #444; }
+		#doc code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.86em; background: #f3f4f5; padding: 0.1em 0.3em; border-radius: 3px; }
+		#doc pre { background: #f6f7f8; border: 1px solid #e3e5e7; border-radius: 6px; padding: 0.8em 1em; white-space: pre-wrap; break-inside: avoid; }
+		#doc pre code { background: none; padding: 0; font-size: 0.82em; }
+		#doc table { border-collapse: collapse; width: 100%; font-size: 0.92em; break-inside: avoid; }
+		#doc th, #doc td { border: 1px solid #ccc; padding: 0.35em 0.6em; vertical-align: top; }
+		#doc th:not([align]), #doc td:not([align]) { text-align: left; }
+		#doc th { background: #f3f4f5; }
+		#doc img { max-width: 100%; }
+		#doc hr { border: 0; border-top: 1px solid #ccc; margin: 1.5em 0; }
+		#doc .katex-display { overflow-x: auto; overflow-y: hidden; }
+		#doc .pagebreak { break-after: page; height: 0; }
+		@media screen {
+		.paper-wrap #doc .pagebreak { break-after: auto; height: 0; border-top: 2px dashed #bbb; margin: 1.5em -1em; position: relative; }
+		.paper-wrap #doc .pagebreak::after { content: "page break"; position: absolute; right: 0; top: -0.75em; font: 0.7rem var(--sans); color: #999; background: #fff; padding: 0 0.3em; }
+		}
+
+		@media print {
+			body > *:not(main), main > *:not(.md-grid), .md-grid > *:not(.paper-wrap) { display: none !important; }
+			body, main, .md-grid, .paper-wrap { display: block !important; margin: 0 !important; padding: 0 !important; border: 0 !important; max-width: none !important; max-height: none !important; overflow: visible !important; background: #fff !important; }
+			#doc { box-shadow: none; width: auto !important; padding: 0 !important; }
+		}
+	</style>
+	<style id="pageStyle"></style>
+</head>
+
+<body>
+	<header id="tool-nav"></header>
+
+	<main class="tool-main">
+		<div class="tool-head">
+			<div class="tool-kicker">PDF</div>
+			<h1>Markdown to PDF</h1>
+			<p>Write or drop in Markdown, check the page preview, and save it as a PDF. Tables, code, links, images
+				and LaTeX maths (<code>$x^2$</code>, <code>$$...$$</code>) all work. Put <code>\newpage</code> on its own
+				line to start a new page.</p>
+			<div class="privacy-note"><i class="fa-solid fa-lock" aria-hidden="true"></i> Runs in your browser. Nothing is
+				uploaded.</div>
+		</div>
+
+		<div class="opts">
+			<label class="field">File name <input type="text" id="name" value="document" style="width:170px"></label>
+			<label class="field">Page <select id="size">
+					<option value="A4">A4</option>
+					<option value="Letter">Letter</option>
+				</select></label>
+			<label class="field">Margins <select id="margin">
+					<option value="12mm">Narrow</option>
+					<option value="20mm" selected>Normal</option>
+					<option value="28mm">Wide</option>
+				</select></label>
+			<label class="field">Font <select id="font">
+					<option value="sans">Sans serif</option>
+					<option value="serif">Serif</option>
+				</select></label>
+			<label class="field">Text size <select id="fsize">
+					<option value="10pt">Small</option>
+					<option value="11pt" selected>Medium</option>
+					<option value="12.5pt">Large</option>
+				</select></label>
+			<label class="check"><input type="checkbox" id="numbers" checked> Page numbers</label>
+			<button class="btn" id="save"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Save as PDF</button>
+		</div>
+
+		<div class="md-grid">
+			<div>
+				<div class="dropzone slim" id="drop"><strong>Open a .md file</strong> <span>or drop it here</span></div>
+				<textarea id="md" spellcheck="true" aria-label="Markdown"></textarea>
+				<div class="btn-row" style="margin-top:.6rem">
+					<button class="btn ghost" id="sample">Show an example</button>
+					<button class="btn ghost" id="clear">Clear</button>
+					<span class="status" id="status"></span>
+				</div>
+			</div>
+			<div class="paper-wrap">
+				<div id="doc" class="sans"></div>
+			</div>
+		</div>
+
+		<div class="panel" style="margin-top:1rem">
+			<p class="panel-title">When the save window opens</p>
+			<p class="hint" style="margin:0">Choose <b>Save as PDF</b> as the destination. If you see a date, a web
+				address or a title at the edges of the page, open <b>More settings</b> and untick <b>Headers and
+					footers</b>. On a phone, use Share, then Print, then share or save the PDF.</p>
+		</div>
+	</main>
+
+	<footer id="tool-footer"></footer>
+
+	<script src="../_shared/tool.js?v=20261203"></script>
+	<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+	<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+	<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+	<script>
+		Lab.chrome("Markdown to PDF");
+		const $ = (id) => document.getElementById(id);
+		const KEY = "lab-md2pdf";
+		const SAMPLE = `# Weekly lab notes
+
+**Prepared by:** Your name · **Date:** 22 December 2026
+
+## What we did
+
+- Ran the summarisation baseline on the *new* split
+- Cleaned 1,200 transcripts and removed names
+- Met with the clinical team about the rating scale
+
+## Results
+
+| Model | ROUGE-L | Clinician score |
+|-------|--------:|----------------:|
+| Baseline | 0.31 | 3.2 / 5 |
+| Ours | **0.38** | **4.1 / 5** |
+
+The loss we used is $\\mathcal{L} = -\\sum_i y_i \\log \\hat{y}_i$, and on a full line:
+
+$$F_1 = \\frac{2 \\cdot P \\cdot R}{P + R}$$
+
+> Numbers are on the held-out set only.
+
+\\newpage
+
+## Next week
+
+1. Write the error analysis
+2. Share the draft with the team
+
+\`\`\`python
+def f1(p, r):
+    return 2 * p * r / (p + r)
+\`\`\`
+
+More at [proadhikary.github.io](https://proadhikary.github.io/).
+`;
+
+		// Keep $...$ maths away from the Markdown parser, then hand it to KaTeX after.
+		function protectMath(src) {
+			const keep = [];
+			const stash = (m) => "\u0000M" + (keep.push(m) - 1) + "\u0000";
+			const parts = src.split(/(```[\s\S]*?```|`[^`\n]+`)/);
+			const out = parts.map((p, i) => (i % 2 ? p : p
+				.replace(/\$\$[\s\S]+?\$\$/g, stash)
+				.replace(/\\\[[\s\S]+?\\\]/g, stash)
+				.replace(/(^|[^\\$])(\$[^\s$](?:[^$\n]*?[^\s\\$])?\$)(?!\d)/g, (m, a, b) => a + stash(b))
+				.replace(/^[ \t]*\\(newpage|pagebreak)[ \t]*$/gm, '\n<div class="pagebreak"></div>\n')))
+				.join("");
+			return { text: out, keep };
+		}
+		const escHtml = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+
+		let timer;
+		function render() {
+			const md = $("md").value;
+			const { text, keep } = protectMath(md);
+			let html = marked.parse(text, { gfm: true, breaks: false });
+			html = html.replace(/\u0000M(\d+)\u0000/g, (m, i) => escHtml(keep[+i]));
+			$("doc").innerHTML = DOMPurify.sanitize(html, { ADD_ATTR: ["target"] });
+			$("doc").querySelectorAll("a[href^='http']").forEach((a) => { a.target = "_blank"; a.rel = "noopener"; });
+			if (window.renderMathInElement) {
+				renderMathInElement($("doc"), {
+					delimiters: [
+						{ left: "$$", right: "$$", display: true },
+						{ left: "\\[", right: "\\]", display: true },
+						{ left: "$", right: "$", display: false }
+					],
+					throwOnError: false
+				});
+			}
+			const words = (md.match(/[\p{L}\p{N}]+/gu) || []).length;
+			Lab.status($("status"), words ? words.toLocaleString() + " words" : "");
+			try { localStorage.setItem(KEY, md); } catch (e) { }
+		}
+
+		function layout() {
+			const size = $("size").value, margin = $("margin").value;
+			const doc = $("doc");
+			doc.className = $("font").value;
+			doc.style.fontSize = $("fsize").value;
+			doc.style.lineHeight = "1.55";
+			// On screen the preview has the page's width and margins.
+			doc.style.width = size === "A4" ? "210mm" : "215.9mm";
+			doc.style.padding = margin;
+			doc.style.zoom = "";
+			const wrap = doc.parentElement;
+			const fit = (wrap.clientWidth - 40) / doc.offsetWidth;
+			doc.style.zoom = fit < 1 ? fit.toFixed(3) : "";
+			const num = $("numbers").checked
+				? `@bottom-center { content: counter(page) " / " counter(pages); font: 9pt system-ui, sans-serif; color: #666; }`
+				: "";
+			$("pageStyle").textContent = `@page { size: ${size}; margin: ${margin}; ${num} }`;
+			try { localStorage.setItem(KEY + "-opts", JSON.stringify(["size", "margin", "font", "fsize", "numbers", "name"].map((k) => $(k).type === "checkbox" ? $(k).checked : $(k).value))); } catch (e) { }
+		}
+
+		function save() {
+			if (!$("md").value.trim()) return Lab.status($("status"), "Write or open some Markdown first.", "error");
+			const title = document.title;
+			// Browsers use the page title as the suggested file name.
+			document.title = ($("name").value.trim() || "document").replace(/\.pdf$/i, "").replace(/[\\/:*?"<>|]+/g, "-");
+			const zoom = $("doc").style.zoom;
+			$("doc").style.zoom = "";
+			window.print();
+			setTimeout(() => { document.title = title; $("doc").style.zoom = zoom; }, 500);
+		}
+
+		Lab.dropzone($("drop"), {
+			accept: ".md,.markdown,.txt,text/markdown,text/plain",
+			multiple: false,
+			onFiles: async ([f]) => {
+				$("md").value = await f.text();
+				$("name").value = f.name.replace(/\.(md|markdown|txt)$/i, "");
+				render(); layout();
+			}
+		});
+		$("md").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 150); });
+		["size", "margin", "font", "fsize", "numbers", "name"].forEach((k) => $(k).addEventListener("input", layout));
+		$("sample").addEventListener("click", () => { $("md").value = SAMPLE; $("name").value = "lab-notes"; render(); layout(); });
+		$("clear").addEventListener("click", () => { $("md").value = ""; render(); $("md").focus(); });
+		$("save").addEventListener("click", save);
+		window.addEventListener("resize", layout);
+		window.addEventListener("beforeprint", () => { $("doc").style.zoom = ""; });
+		window.addEventListener("afterprint", layout);
+
+		try {
+			const o = JSON.parse(localStorage.getItem(KEY + "-opts") || "null");
+			if (o) ["size", "margin", "font", "fsize", "numbers", "name"].forEach((k, i) => { if ($(k).type === "checkbox") $(k).checked = o[i]; else if (o[i]) $(k).value = o[i]; });
+			$("md").value = localStorage.getItem(KEY) || SAMPLE;
+		} catch (e) { $("md").value = SAMPLE; }
+		render(); layout();
+		// KaTeX loads after the page; draw the maths once it is ready.
+		window.addEventListener("load", render);
+	</script>
+</body>
+
+</html>

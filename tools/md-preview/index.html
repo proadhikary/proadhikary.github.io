@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!-- seo:start (scripts/build_seo.py) -->
+	<title>Markdown Preview: free, in your browser | Pocket</title>
+	<meta name="description" content="See Markdown rendered as you type, with tables, code and LaTeX maths, then copy the HTML or download it as a web page. Runs in your browser.">
+	<meta name="author" content="Prottay Kumar Adhikary">
+	<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+	<link rel="canonical" href="https://proadhikary.github.io/tools/md-preview/">
+	<link rel="alternate" type="application/rss+xml" title="Thoughts by Prottay Kumar Adhikary" href="https://proadhikary.github.io/feed.xml">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Markdown Preview: free, in your browser | Pocket">
+	<meta property="og:description" content="See Markdown rendered as you type, with tables, code and LaTeX maths, then copy the HTML or download it as a web page. Runs in your browser.">
+	<meta property="og:url" content="https://proadhikary.github.io/tools/md-preview/">
+	<meta property="og:image" content="https://proadhikary.github.io/assets/img/og/site.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:site_name" content="Prottay Kumar Adhikary">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Markdown Preview: free, in your browser | Pocket">
+	<meta name="twitter:description" content="See Markdown rendered as you type, with tables, code and LaTeX maths, then copy the HTML or download it as a web page. Runs in your browser.">
+	<meta name="twitter:image" content="https://proadhikary.github.io/assets/img/og/site.png">
+	<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Markdown Preview",
+   "description": "See Markdown rendered as you type, with tables, code and LaTeX maths, then copy the HTML or download it as a web page. Runs in your browser.",
+   "url": "https://proadhikary.github.io/tools/md-preview/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+   },
+   "author": {
+    "@id": "https://proadhikary.github.io/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://proadhikary.github.io/#person",
+   "name": "Prottay Kumar Adhikary",
+   "alternateName": [
+    "Prottay Adhikary",
+    "P. K. Adhikary",
+    "প্রত্যয় কুমার অধিকারী",
+    "proadhikary"
+   ],
+   "givenName": "Prottay",
+   "familyName": "Adhikary",
+   "url": "https://proadhikary.github.io/",
+   "image": "https://proadhikary.github.io/assets/img/pro.ico",
+   "jobTitle": "Doctoral Researcher",
+   "description": "Prottay Kumar Adhikary is a PhD researcher at IIT Delhi working on NLP and intelligent systems for mental healthcare: therapy conversations, clinical notes and small language models that support therapists.",
+   "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Indian Institute of Technology Delhi",
+    "alternateName": "IIT Delhi",
+    "url": "https://home.iitd.ac.in/"
+   },
+   "alumniOf": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "National Institute of Technology Silchar"
+    },
+    {
+     "@type": "EducationalOrganization",
+     "name": "Notre Dame College, Dhaka"
+    }
+   ],
+   "knowsAbout": [
+    "Natural language processing",
+    "Large language models",
+    "Small language models",
+    "AI for mental health",
+    "Psychotherapy conversation summarisation",
+    "Clinical note generation",
+    "Human-computer interaction",
+    "Mental health workforce in India and Bangladesh"
+   ],
+   "knowsLanguage": [
+    "Bengali",
+    "English",
+    "Hindi"
+   ],
+   "sameAs": [
+    "https://scholar.google.com/citations?user=zjaqexkAAAAJ&hl=en",
+    "https://orcid.org/0000-0002-3025-9721",
+    "https://github.com/proadhikary",
+    "https://www.linkedin.com/in/proadhikary/",
+    "https://www.researchgate.net/profile/Prottay-Adhikary"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://proadhikary.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Pocket",
+     "item": "https://proadhikary.github.io/tools.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Markdown Preview",
+     "item": "https://proadhikary.github.io/tools/md-preview/"
+    }
+   ]
+  }
+ ]
+}
+	</script>
+	<!-- seo:end -->
+	<meta name="theme-color" content="#faf8f3">
+	<link rel="icon" type="image/x-icon" href="../../assets/img/pro.ico">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+	<link rel="stylesheet" href="../_shared/tool.css?v=20261203">
+	<style id="mdStyle">
+		.md-body { color: #1f2328; line-height: 1.6; overflow-wrap: break-word; font-size: 15px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Bengali", sans-serif; }
+		.md-body > :first-child { margin-top: 0; }
+		.md-body h1, .md-body h2, .md-body h3, .md-body h4 { line-height: 1.25; margin: 1.4em 0 0.6em; font-weight: 600; }
+		.md-body h1 { font-size: 1.9em; padding-bottom: 0.3em; border-bottom: 1px solid #d8dee4; }
+		.md-body h2 { font-size: 1.45em; padding-bottom: 0.3em; border-bottom: 1px solid #d8dee4; }
+		.md-body h3 { font-size: 1.2em; }
+		.md-body p, .md-body ul, .md-body ol, .md-body blockquote, .md-body pre, .md-body table { margin: 0 0 1em; }
+		.md-body li + li { margin-top: 0.25em; }
+		.md-body a { color: #0b4f9c; }
+		.md-body blockquote { padding: 0 1em; border-left: 3px solid #d0d7de; color: #59636e; }
+		.md-body code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.86em; background: #eff1f3; padding: 0.15em 0.35em; border-radius: 4px; }
+		.md-body pre { background: #f6f8fa; border-radius: 6px; padding: 0.9em 1em; overflow: auto; }
+		.md-body pre code { background: none; padding: 0; }
+		.md-body table { border-collapse: collapse; display: block; overflow: auto; }
+		.md-body th, .md-body td { border: 1px solid #d0d7de; padding: 0.4em 0.8em; }
+		.md-body th { background: #f6f8fa; font-weight: 600; }
+		.md-body img { max-width: 100%; }
+		.md-body hr { border: 0; border-top: 2px solid #d8dee4; margin: 1.6em 0; }
+		.md-body input[type="checkbox"] { margin-right: 0.4em; }
+		.md-body ul:has(> li > input[type="checkbox"]) { list-style: none; padding-left: 1.2em; }
+		.md-body .katex-display { overflow-x: auto; overflow-y: hidden; }
+	</style>
+	<style>
+		.tool-main { max-width: 1200px; }
+		.md-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+		@media (max-width: 900px) { .md-grid { grid-template-columns: 1fr; } }
+		.pane { height: 620px; }
+		#md { font-family: var(--mono); font-size: 0.86rem; line-height: 1.5; height: 100%; resize: none; }
+		.out { border: 2px solid var(--rule); border-radius: 12px; background: #fff; overflow: auto; height: 100%; padding: 1.25rem 1.5rem; }
+		#htmlOut { font-family: var(--mono); font-size: 0.8rem; white-space: pre-wrap; word-break: break-word; margin: 0; }
+		.bar { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; }
+		.dropzone.slim { padding: 0.55rem 1rem; }
+		.dropzone.slim strong { font-size: 0.88rem; }
+	</style>
+</head>
+
+<body>
+	<header id="tool-nav"></header>
+
+	<main class="tool-main">
+		<div class="tool-head">
+			<div class="tool-kicker">Text</div>
+			<h1>Markdown Preview</h1>
+			<p>Type Markdown on the left and see it rendered on the right as you go. Tables, task lists, code, links and
+				LaTeX maths (<code>$x^2$</code>, <code>$$...$$</code>) all work. Copy the HTML, or download it as a web page.</p>
+			<div class="privacy-note"><i class="fa-solid fa-lock" aria-hidden="true"></i> Runs in your browser. Nothing is
+				uploaded.</div>
+		</div>
+
+		<div class="bar">
+			<div class="segmented" role="tablist" aria-label="View">
+				<button class="is-active" data-view="preview">Preview</button>
+				<button data-view="html">HTML</button>
+			</div>
+			<div class="btn-row" style="margin:0">
+				<button class="btn ghost" id="copy"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy HTML</button>
+				<button class="btn ghost" id="dlHtml"><i class="fa-solid fa-download" aria-hidden="true"></i> .html</button>
+				<button class="btn ghost" id="dlMd"><i class="fa-solid fa-download" aria-hidden="true"></i> .md</button>
+				<a class="btn ghost" href="../md-to-pdf/"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Make a PDF</a>
+			</div>
+		</div>
+
+		<div class="md-grid">
+			<div class="pane"><textarea id="md" spellcheck="true" aria-label="Markdown"></textarea></div>
+			<div class="pane">
+				<div class="out md-body" id="preview"></div>
+				<div class="out" id="htmlBox" hidden><pre id="htmlOut"></pre></div>
+			</div>
+		</div>
+
+		<div class="btn-row" style="margin-top:.75rem">
+			<div class="dropzone slim" id="drop"><strong>Open a .md file</strong> <span>or drop it here</span></div>
+			<button class="btn ghost" id="sample">Show an example</button>
+			<button class="btn ghost" id="clear">Clear</button>
+			<span class="status" id="status"></span>
+		</div>
+	</main>
+
+	<footer id="tool-footer"></footer>
+
+	<script src="../_shared/tool.js?v=20261203"></script>
+	<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+	<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+	<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+	<script>
+		Lab.chrome("Markdown Preview");
+		const $ = (id) => document.getElementById(id);
+		const KEY = "lab-mdpreview";
+		const SAMPLE = `# Markdown in one screen
+
+Write **bold**, *italic*, ~~struck out~~ and \`inline code\`. Links look like [this](https://proadhikary.github.io/).
+
+## Lists
+
+- An item
+  - A nested item
+1. A numbered item
+2. Another one
+
+- [x] Write the abstract
+- [ ] Make the figures
+
+## A table
+
+| Measure | Value |
+|---------|------:|
+| Participants | 120 |
+| Sessions | 840 |
+
+## Maths and code
+
+Inline $E = mc^2$, or on its own line:
+
+$$\\kappa = \\frac{p_o - p_e}{1 - p_e}$$
+
+\`\`\`js
+const hello = (name) => \`Hello, \${name}\`;
+\`\`\`
+
+> A quote, for when someone else said it better.
+
+---
+
+![A small picture](https://proadhikary.github.io/assets/img/pro.ico)
+`;
+
+		function protectMath(src) {
+			const keep = [];
+			const stash = (m) => "\u0000M" + (keep.push(m) - 1) + "\u0000";
+			const parts = src.split(/(```[\s\S]*?```|`[^`\n]+`)/);
+			return {
+				keep, text: parts.map((p, i) => (i % 2 ? p : p
+					.replace(/\$\$[\s\S]+?\$\$/g, stash)
+					.replace(/\\\[[\s\S]+?\\\]/g, stash)
+					.replace(/(^|[^\\$])(\$[^\s$](?:[^$\n]*?[^\s\\$])?\$)(?!\d)/g, (m, a, b) => a + stash(b)))).join("")
+			};
+		}
+		const escHtml = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+
+		let html = "", timer;
+		function render() {
+			const md = $("md").value;
+			const { text, keep } = protectMath(md);
+			const raw = marked.parse(text, { gfm: true }).replace(/\u0000M(\d+)\u0000/g, (m, i) => escHtml(keep[+i]));
+			html = DOMPurify.sanitize(raw);
+			$("preview").innerHTML = html;
+			$("preview").querySelectorAll("a[href^='http']").forEach((a) => { a.target = "_blank"; a.rel = "noopener"; });
+			if (window.renderMathInElement) {
+				renderMathInElement($("preview"), {
+					delimiters: [{ left: "$$", right: "$$", display: true }, { left: "\\[", right: "\\]", display: true }, { left: "$", right: "$", display: false }],
+					throwOnError: false
+				});
+			}
+			$("htmlOut").textContent = html.trim();
+			const words = (md.match(/[\p{L}\p{N}]+/gu) || []).length;
+			Lab.status($("status"), words ? words.toLocaleString() + " words" : "");
+			try { localStorage.setItem(KEY, md); } catch (e) { }
+		}
+
+		// Keep the preview roughly level with the part of the text being edited.
+		$("md").addEventListener("scroll", () => {
+			const t = $("md"), box = $("preview").hidden ? $("htmlBox") : $("preview");
+			const r = t.scrollTop / Math.max(1, t.scrollHeight - t.clientHeight);
+			box.scrollTop = r * (box.scrollHeight - box.clientHeight);
+		});
+
+		document.querySelectorAll(".segmented button").forEach((b) => b.addEventListener("click", () => {
+			document.querySelectorAll(".segmented button").forEach((x) => x.classList.toggle("is-active", x === b));
+			$("preview").hidden = b.dataset.view !== "preview";
+			$("htmlBox").hidden = b.dataset.view !== "html";
+		}));
+
+		const title = () => (($("md").value.match(/^#\s+(.+)$/m) || [])[1] || "document").trim();
+		const fileName = () => title().toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "").slice(0, 60) || "document";
+		$("copy").addEventListener("click", (e) => Lab.copy(html.trim(), e.currentTarget));
+		$("dlMd").addEventListener("click", () => Lab.download($("md").value, fileName() + ".md", "text/markdown;charset=utf-8"));
+		$("dlHtml").addEventListener("click", () => {
+			const page = `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n<title>${escHtml(title())}</title>\n` +
+				`<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">\n<style>\nbody { max-width: 760px; margin: 2rem auto; padding: 0 1rem; }\n` +
+				$("mdStyle").textContent.replace(/\.md-body/g, "body").trim() + "\n</style>\n</head>\n<body>\n" + $("preview").innerHTML + "\n</body>\n</html>\n";
+			Lab.download(page, fileName() + ".html", "text/html;charset=utf-8");
+		});
+
+		Lab.dropzone($("drop"), {
+			accept: ".md,.markdown,.txt,text/markdown,text/plain", multiple: false,
+			onFiles: async ([f]) => { $("md").value = await f.text(); render(); }
+		});
+		$("md").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 120); });
+		$("sample").addEventListener("click", () => { $("md").value = SAMPLE; render(); });
+		$("clear").addEventListener("click", () => { $("md").value = ""; render(); $("md").focus(); });
+
+		try { $("md").value = localStorage.getItem(KEY) || SAMPLE; } catch (e) { $("md").value = SAMPLE; }
+		render();
+		window.addEventListener("load", render);
+	</script>
+</body>
+
+</html>

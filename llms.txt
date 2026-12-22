@@ -90,6 +90,7 @@ Three years of NLP as an undergraduate taught him that he cared less about theor
 - [Split & Extract PDF](https://proadhikary.github.io/tools/pdf-split/): Pull out page ranges, or split every page into its own file.
 - [Images to PDF](https://proadhikary.github.io/tools/images-to-pdf/): Turn JPG/PNG scans or photos into a single PDF.
 - [Add Page Numbers to PDF](https://proadhikary.github.io/tools/pdf-page-numbers/): Number the pages of a PDF, with your choice of position, format and start number.
+- [Markdown to PDF](https://proadhikary.github.io/tools/md-to-pdf/): Turn Markdown notes into a clean PDF, with tables, code and LaTeX maths.
 - [Rotate & Delete PDF Pages](https://proadhikary.github.io/tools/pdf-rotate/): Turn sideways pages upright and remove pages you don't need, with previews.
 - [Compress & Resize Image](https://proadhikary.github.io/tools/image-compress/): Shrink, resize and convert images to JPG, PNG or WebP.
 - [Remove Photo Metadata](https://proadhikary.github.io/tools/strip-metadata/): See the camera, date and GPS location hidden in your photos, then save clean copies.
@@ -103,6 +104,8 @@ Three years of NLP as an undergraduate taught him that he cared less about theor
 - [Word Counter & Readability](https://proadhikary.github.io/tools/word-count/): Words, characters, reading time and Flesch readability for abstracts.
 - [QR Code Maker](https://proadhikary.github.io/tools/qr-code/): QR codes for posters and slides. Download as PNG or SVG.
 - [Clean Pasted Text](https://proadhikary.github.io/tools/clean-text/): Fix text copied from a PDF: join broken lines, repair split words and tidy spaces and quotes.
+- [Markdown Preview](https://proadhikary.github.io/tools/md-preview/): See Markdown rendered as you type, then copy the HTML or save it as a web page.
+- [HTML Preview](https://proadhikary.github.io/tools/html-preview/): Paste HTML, CSS and JavaScript and see the page live, at desktop, tablet or phone width.
 - [Compare Texts](https://proadhikary.github.io/tools/text-diff/): See what changed between two versions of a text, word by word or line by line.
 - [Random Picker & Groups](https://proadhikary.github.io/tools/team-picker/): Pick a random name, draw several, split a list into groups or shuffle the order.
 
